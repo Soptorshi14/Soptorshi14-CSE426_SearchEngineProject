@@ -1,0 +1,21 @@
+# Core libraries
+
+pandas>=2.0.0
+numpy>=1.24.0
+
+# NLP preprocessing
+
+nltk>=3.8.1
+
+# User Interface
+
+gradio>=5.0.0
+
+# Optional utilities
+
+tqdm>=4.66.0
+
+# Notebook support
+
+jupyter>=1.0.0
+ipykernel>=6.0.0
